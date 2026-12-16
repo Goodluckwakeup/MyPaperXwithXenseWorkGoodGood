@@ -1,0 +1,30 @@
+{
+  "status": "tactile_replay_complete",
+  "frames": 796,
+  "persistent_instances": 2,
+  "worker_processes": 1,
+  "sequential_left_right": true,
+  "updates_per_observation_per_side": 10,
+  "nstep": 3,
+  "experimental_virtual_gel": true,
+  "uncalibrated": true,
+  "production_accepted": false,
+  "graphics_renderer": "llvmpipe (LLVM 12.0.0, 256 bits)",
+  "sides": {
+    "left": {
+      "max_rgb_mae": 2.9401023809523807,
+      "max_marker_displacement_sdk_units": 1.0891937499786737,
+      "max_force_sdk_units": 0.891048547901077,
+      "release_final_window_rgb_mae_max": 0.0,
+      "release_final_window_force_difference_max": 0.0
+    },
+    "right": {
+      "max_rgb_mae": 3.080829761904762,
+      "max_marker_displacement_sdk_units": 1.1776641131139836,
+      "max_force_sdk_units": 0.935653788520731,
+      "release_final_window_rgb_mae_max": 0.0,
+      "release_final_window_force_difference_max": 0.0
+    }
+  },
+  "wall_seconds": 752.7941227490082
+}

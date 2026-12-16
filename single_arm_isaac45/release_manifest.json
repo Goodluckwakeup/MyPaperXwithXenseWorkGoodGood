@@ -7,6 +7,11 @@
       "sha256": "9ea31cb70390861cb6c00a0a222ee7debb3755602b670b1464d05d5cd62f460d"
     },
     {
+      "path": "scripts/batch.py",
+      "bytes": 3899,
+      "sha256": "dfe1d871d21170420be85aeae1810c5492b8be9569c970f33d117f2bcb2cec7b"
+    },
+    {
       "path": "scripts/build_test_plan.py",
       "bytes": 2345,
       "sha256": "347953b6e54e3f793206be6e280ac78d4e00cfec3b83588e51bac38614598cd9"
@@ -73,8 +78,8 @@
     },
     {
       "path": "scripts/test_episode.py",
-      "bytes": 24254,
-      "sha256": "f0668d110dc0898bc8076b7d3a8e1346f8aa2ce3a38efecd478ea4bdaa127759"
+      "bytes": 24383,
+      "sha256": "59362986a84ae0e260cdced3831368de7a4ec5ef6bc0e7cb8e67ad819e66d930"
     },
     {
       "path": "scripts/view.py",

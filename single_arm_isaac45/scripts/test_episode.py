@@ -4,7 +4,7 @@
 The bottle is reset during initialization only; subsequent motion is physical.
 """
 from pathlib import Path
-import argparse,json,time,hashlib,traceback
+import argparse,json,time,hashlib,traceback,os
 parser=argparse.ArgumentParser();parser.add_argument('--plan',type=Path,required=True);parser.add_argument('--output',type=Path,required=True);parser.add_argument('--state-only',action='store_true');parser.add_argument('--cell',type=int,default=-1)
 parser.add_argument('--grip-profile',type=Path);parser.add_argument('--grasp-probe',action='store_true');parser.add_argument('--contact-report',action='store_true');args=parser.parse_args()
 root=Path(__file__).resolve().parents[1];args.output.mkdir(parents=True,exist_ok=False);out=args.output
@@ -28,6 +28,7 @@ result={'status':'initializing','task_success':False,'raw_complete':False,'datas
 try:
     from isaacsim import SimulationApp
     launch={'headless':True,'width':640,'height':480,'renderer':'RayTracedLighting','multi_gpu':False,'anti_aliasing':0,'limit_cpu_threads':8,'create_new_stage':False,
+            'active_gpu':int(os.environ.get('PIPER_GPU_INDEX','0')),'physics_gpu':int(os.environ.get('PIPER_GPU_INDEX','0')),
             'extra_args':['--/app/hydraEngine/waitIdle=true','--/app/updateOrder/checkForHydraRenderComplete=1000']}
     # Use the verified official rendering experience when collecting cameras.
     # The experimental minimal experience can return empty render products.

@@ -66,3 +66,20 @@ FEM 使用左右两个持久实例，按帧逐侧处理，每侧每观测保持 
 ![新场景的全局观测，转运结束](validation/global_t15.png)
 
 ![修正安装后的腕部观测](validation/wrist_t15.png)
+
+## 四卡采集与后续 CPU 触觉
+
+只需先设置 ISAAC_ROOT、XENSE_ROOT、TACTILE_PYTHON，路径写法见上文。两个阶段分别启动。四卡需均支持 Isaac RTX，编号按 nvidia-smi 的物理编号。本机仅一张 4090，四卡同时运行尚未实测。50 点固定分成 13/13/12/12 条，每卡一个串行 worker，物理继续用 CPU。请为四个进程预留足够 CPU、内存、显存和约 100GB 数据空间。
+
+```bash
+# 第一阶段，仅 GPU 场景渲染、物理状态、RGB 和左右光学深度
+nohup python3 -u scripts/batch.py capture --gpus 0 1 2 3 --output /你的数据盘/green50 > capture.log 2>&1 < /dev/null &
+# 查看各卡进度
+python3 scripts/batch.py status --output /你的数据盘/green50
+# 第二阶段，采集完成后另行启动 CPU FEM，4 个独立 episode 并行
+nohup python3 -u scripts/batch.py fem --workers 4 --output /你的数据盘/green50 > fem.log 2>&1 < /dev/null &
+```
+
+第一阶段绝不自动调用 FEM。每卡日志为 gpu0.log 至 gpu3.log。第二阶段日志在各 cell/fem.log。每条仍为左右两个持久传感器，保持完整 796 帧和计算参数。四路归档回执写 fem_receipt.json。断点恢复仅跳过哈希核对通过的完整结果，部分失败结果保留供排查。四卡编号不会改变固定采样清单。
+
+本次实测 cell27 和 cell00 完整采集成功。cell27 左右 FEM 全 796 帧、接触、释放、四路检查及 6415 文件归档回读通过，见 validation/four_stream_review.json。归档验证不代表物理触觉已标定。四卡调度已检查 50 个 cell 无重复遗漏，尚未四卡硬件实测。
