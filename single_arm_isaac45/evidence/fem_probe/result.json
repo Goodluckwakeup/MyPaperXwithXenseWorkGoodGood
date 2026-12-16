@@ -1,0 +1,122 @@
+{
+  "diagnostic": "synthetic_depth_sdk_only",
+  "scene_contact_validated": false,
+  "sides": {
+    "left": {
+      "baseline": {
+        "rgb_shape": [
+          700,
+          400,
+          3
+        ],
+        "marker_shape": [
+          20,
+          11,
+          3
+        ],
+        "force_shape": [
+          700,
+          3
+        ],
+        "force_norm": 0.0,
+        "seconds": 0.3328620991669595
+      },
+      "contact": {
+        "rgb_shape": [
+          700,
+          400,
+          3
+        ],
+        "marker_shape": [
+          20,
+          11,
+          3
+        ],
+        "force_shape": [
+          700,
+          3
+        ],
+        "force_norm": 0.4098462766043962,
+        "seconds": 0.5193775908555835
+      },
+      "release": {
+        "rgb_shape": [
+          700,
+          400,
+          3
+        ],
+        "marker_shape": [
+          20,
+          11,
+          3
+        ],
+        "force_shape": [
+          700,
+          3
+        ],
+        "force_norm": 0.0,
+        "seconds": 0.3085168411489576
+      },
+      "contact_rgb_mae": 1.8733880952380952,
+      "release_rgb_mae": 0.0
+    },
+    "right": {
+      "baseline": {
+        "rgb_shape": [
+          700,
+          400,
+          3
+        ],
+        "marker_shape": [
+          20,
+          11,
+          3
+        ],
+        "force_shape": [
+          700,
+          3
+        ],
+        "force_norm": 0.0,
+        "seconds": 0.3269651411101222
+      },
+      "contact": {
+        "rgb_shape": [
+          700,
+          400,
+          3
+        ],
+        "marker_shape": [
+          20,
+          11,
+          3
+        ],
+        "force_shape": [
+          700,
+          3
+        ],
+        "force_norm": 0.4098462766043962,
+        "seconds": 0.5129756010137498
+      },
+      "release": {
+        "rgb_shape": [
+          700,
+          400,
+          3
+        ],
+        "marker_shape": [
+          20,
+          11,
+          3
+        ],
+        "force_shape": [
+          700,
+          3
+        ],
+        "force_norm": 0.0,
+        "seconds": 0.30392866604961455
+      },
+      "contact_rgb_mae": 1.8733880952380952,
+      "release_rgb_mae": 0.0
+    }
+  }
+}

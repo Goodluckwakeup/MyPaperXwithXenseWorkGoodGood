@@ -1,0 +1,505 @@
+{
+  "source_sha256": "91e919b75daf1818bd62f56ecc2c714f0ce3e7cf9bcdc6199631056ec919d9e8",
+  "hole_count": 48,
+  "holes": [
+    {
+      "center_asset_mm": [
+        14.900001252553826,
+        25.35,
+        7.851585853374526
+      ],
+      "radius_mm": 6.249999762099776,
+      "max_circle_residual_mm": 2.543479070027388e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        28.90000130455083,
+        25.35,
+        7.851585352201809
+      ],
+      "radius_mm": 6.249999987649399,
+      "max_circle_residual_mm": 2.284631694493555e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        42.90000161915265,
+        25.35,
+        7.851585633964689
+      ],
+      "radius_mm": 6.249999931754446,
+      "max_circle_residual_mm": 3.100202973449484e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        56.90000115129791,
+        25.35,
+        7.851585355003749
+      ],
+      "radius_mm": 6.250000217023258,
+      "max_circle_residual_mm": 2.1808400152423246e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        70.9000015258753,
+        25.35,
+        7.851586652102014
+      ],
+      "radius_mm": 6.2500000857751,
+      "max_circle_residual_mm": 2.3702362161870383e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        84.90000117755002,
+        25.35,
+        7.851586397269898
+      ],
+      "radius_mm": 6.250000357119997,
+      "max_circle_residual_mm": 3.3504394627570377e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        98.9000009042316,
+        25.35,
+        7.851586042348686
+      ],
+      "radius_mm": 6.250000210252325,
+      "max_circle_residual_mm": 5.201478236571688e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        112.90000183291484,
+        25.35,
+        7.8515861283890445
+      ],
+      "radius_mm": 6.250000030186929,
+      "max_circle_residual_mm": 4.3454556930555555e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        14.900001252553848,
+        25.35,
+        21.851585841239064
+      ],
+      "radius_mm": 6.249999723370323,
+      "max_circle_residual_mm": 1.9396955677208894e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        28.900001304550937,
+        25.35,
+        21.851585340065803
+      ],
+      "radius_mm": 6.249999948919848,
+      "max_circle_residual_mm": 2.227247601460647e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        42.90000161915249,
+        25.35,
+        21.851585621828974
+      ],
+      "radius_mm": 6.2499998930246505,
+      "max_circle_residual_mm": 2.2112870992074818e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        56.900001151290255,
+        25.35,
+        21.8515853428882
+      ],
+      "radius_mm": 6.250000178294355,
+      "max_circle_residual_mm": 2.312864168629858e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        70.900001525876,
+        25.35,
+        21.851586639943235
+      ],
+      "radius_mm": 6.250000047045469,
+      "max_circle_residual_mm": 2.3080770397143624e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        84.90000117755025,
+        25.35,
+        21.851586385123113
+      ],
+      "radius_mm": 6.250000318390149,
+      "max_circle_residual_mm": 3.3819466143114596e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        98.90000090423163,
+        25.35,
+        21.85158603020716
+      ],
+      "radius_mm": 6.25000017152284,
+      "max_circle_residual_mm": 4.091470199973912e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        112.9000018329148,
+        25.35,
+        21.851586116249848
+      ],
+      "radius_mm": 6.249999991458026,
+      "max_circle_residual_mm": 4.928775652501827e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        14.900001252553842,
+        25.35,
+        35.85158598751717
+      ],
+      "radius_mm": 6.249999748875393,
+      "max_circle_residual_mm": 2.0151852275773763e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        28.900001304550884,
+        25.35,
+        35.85158548634405
+      ],
+      "radius_mm": 6.249999974425009,
+      "max_circle_residual_mm": 2.471724575237033e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        42.9000016191419,
+        25.35,
+        35.85158576811991
+      ],
+      "radius_mm": 6.249999918530374,
+      "max_circle_residual_mm": 2.4092052184343515e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        56.90000115129336,
+        25.35,
+        35.851585489153464
+      ],
+      "radius_mm": 6.250000203798842,
+      "max_circle_residual_mm": 2.2869413225379276e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        70.90000152587686,
+        25.35,
+        35.851586786215634
+      ],
+      "radius_mm": 6.250000072549955,
+      "max_circle_residual_mm": 2.4632992383644137e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        84.90000117755064,
+        25.35,
+        35.85158653139851
+      ],
+      "radius_mm": 6.250000343895217,
+      "max_circle_residual_mm": 3.4434220319568e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        98.90000090423177,
+        25.35,
+        35.85158617648382
+      ],
+      "radius_mm": 6.250000197026963,
+      "max_circle_residual_mm": 4.882682486773149e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        112.90000183291475,
+        25.35,
+        35.85158626252691
+      ],
+      "radius_mm": 6.250000016962876,
+      "max_circle_residual_mm": 4.671061773819929e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        14.900001252547003,
+        25.35,
+        49.85158500535335
+      ],
+      "radius_mm": 6.24999989484695,
+      "max_circle_residual_mm": 2.2173378324552573e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        28.900001304544084,
+        25.35,
+        49.85158450418208
+      ],
+      "radius_mm": 6.25000012039687,
+      "max_circle_residual_mm": 2.213933929517964e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        42.90000161914827,
+        25.35,
+        49.851584785944915
+      ],
+      "radius_mm": 6.250000064501437,
+      "max_circle_residual_mm": 2.750347450231061e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        56.9000011512955,
+        25.35,
+        49.85158450698316
+      ],
+      "radius_mm": 6.250000349770406,
+      "max_circle_residual_mm": 2.0786548828866103e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        70.90000152587761,
+        25.35,
+        49.85158580404757
+      ],
+      "radius_mm": 6.250000218521087,
+      "max_circle_residual_mm": 2.717667947571556e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        84.90000117755092,
+        25.35,
+        49.851585549231594
+      ],
+      "radius_mm": 6.25000048986707,
+      "max_circle_residual_mm": 2.860480367239404e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        98.90000090423185,
+        25.35,
+        49.85158519431729
+      ],
+      "radius_mm": 6.2500003429978,
+      "max_circle_residual_mm": 4.662446050573976e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        112.90000183291475,
+        25.35,
+        49.85158528036076
+      ],
+      "radius_mm": 6.250000162934737,
+      "max_circle_residual_mm": 4.3020764985968185e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        14.900001252552027,
+        25.35,
+        63.851585263437315
+      ],
+      "radius_mm": 6.249999951958671,
+      "max_circle_residual_mm": 3.6776586567199843e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        28.90000130454872,
+        25.35,
+        63.85158476226485
+      ],
+      "radius_mm": 6.25000017750848,
+      "max_circle_residual_mm": 3.546154985656358e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        42.900001619150714,
+        25.35,
+        63.85158504402804
+      ],
+      "radius_mm": 6.25000012161312,
+      "max_circle_residual_mm": 3.625041217425462e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        56.9000011512967,
+        25.35,
+        63.851584765067194
+      ],
+      "radius_mm": 6.2500004068815045,
+      "max_circle_residual_mm": 3.6622627632709737e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        70.90000152587818,
+        25.35,
+        63.85158606213211
+      ],
+      "radius_mm": 6.250000275633204,
+      "max_circle_residual_mm": 3.03131735712725e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        84.90000117755089,
+        25.35,
+        63.85158580731664
+      ],
+      "radius_mm": 6.2500005469788205,
+      "max_circle_residual_mm": 3.5894879859554862e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        98.90000090423216,
+        25.35,
+        63.8515854524026
+      ],
+      "radius_mm": 6.250000400111154,
+      "max_circle_residual_mm": 4.815788537726462e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        112.90000183291463,
+        25.35,
+        63.85158553844631
+      ],
+      "radius_mm": 6.250000220047073,
+      "max_circle_residual_mm": 6.494579027460645e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        14.900001252553329,
+        25.35,
+        77.85158616529381
+      ],
+      "radius_mm": 6.249999680147367,
+      "max_circle_residual_mm": 3.0605860787957795e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        28.900001304550017,
+        25.35,
+        77.85158566412093
+      ],
+      "radius_mm": 6.249999905697695,
+      "max_circle_residual_mm": 3.400839251987975e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        42.9000016191518,
+        25.35,
+        77.8515859458842
+      ],
+      "radius_mm": 6.249999849802478,
+      "max_circle_residual_mm": 3.81796739024054e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        56.9000011512973,
+        25.35,
+        77.85158566692331
+      ],
+      "radius_mm": 6.250000135071604,
+      "max_circle_residual_mm": 3.0451888211047162e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        70.90000152587838,
+        25.35,
+        77.85158696398871
+      ],
+      "radius_mm": 6.250000003822351,
+      "max_circle_residual_mm": 4.081575115222336e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        84.90000117755136,
+        25.35,
+        77.8515867091734
+      ],
+      "radius_mm": 6.25000027516827,
+      "max_circle_residual_mm": 4.224387900819693e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        98.90000090423237,
+        25.35,
+        77.85158635425955
+      ],
+      "radius_mm": 6.250000128301034,
+      "max_circle_residual_mm": 4.880241964322352e-06,
+      "fit_points": 38
+    },
+    {
+      "center_asset_mm": [
+        112.9000018329148,
+        25.35,
+        77.85158644030291
+      ],
+      "radius_mm": 6.249999948234763,
+      "max_circle_residual_mm": 4.090532073952602e-06,
+      "fit_points": 38
+    }
+  ],
+  "target_selection": "maxX/maxY after Y-up to Z-up conversion",
+  "target_local_asset_mm": [
+    112.90000183291484,
+    25.35,
+    7.8515861283890445
+  ],
+  "target_support_world_m": [
+    0.277851564088561,
+    -0.014900001218842732,
+    0.005100000381469727
+  ],
+  "rack_translation_m": [
+    0.16495156225564614,
+    -0.007048415090453687,
+    0.0
+  ],
+  "assumption": "handover support-bottom coordinate identifies target hole, not rack mesh origin",
+  "orientation": "source (x,y,z) to world (x,-z,y)",
+  "status": "reconstructed_from_mesh_and_handover"
+}

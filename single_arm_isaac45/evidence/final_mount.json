@@ -1,0 +1,252 @@
+{
+  "scene": "piper_greenscreen_l515_materials_v1.usda",
+  "scene_sha256": "678f7ea0c1e2838c82a16f93a017ed586b1658e773c22ad30f9874d323bc9325",
+  "source_scene_sha256": "8415b258c68993879e1d39431cdb18261ccc1c42bf114622ed66a01b06399eb5",
+  "camera_in_link6": [
+    [
+      0.013653126373632911,
+      -0.8320719530862088,
+      0.5544996456513998,
+      -0.09635125431679523
+    ],
+    [
+      0.9998999094597668,
+      0.013418874463573016,
+      -0.0044838455014586534,
+      0.0008679030251658032
+    ],
+    [
+      -0.0037098790513563394,
+      0.5545053639915786,
+      0.8321718801437545,
+      0.056621040996856706
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "bracket_in_link6": [
+    [
+      7.083902015180257e-09,
+      -0.9999343580144111,
+      0.011457733733534477,
+      -0.05199280467649851
+    ],
+    [
+      1.0,
+      7.083902015180355e-09,
+      -4.0584063551396583e-11,
+      -0.06388220926576497
+    ],
+    [
+      -4.0584063551448974e-11,
+      0.011457733733534483,
+      0.9999343580144107,
+      0.004250767260807334
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "old_camera_in_link6": [
+    [
+      -4.7809071355378654e-23,
+      0.7193398003386514,
+      -0.6946583704589975,
+      -0.08999999999999989
+    ],
+    [
+      1.0,
+      -7.940933880509066e-23,
+      -2.6469779601696886e-23,
+      -4.163336342344337e-17
+    ],
+    [
+      0.0,
+      -0.6946583704589973,
+      -0.7193398003386512,
+      0.024999999999999994
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "old_bracket_in_link6": [
+    [
+      -4.7809071355378654e-23,
+      -1.0000000000000004,
+      1.3234889800848443e-23,
+      -0.009999999999999926
+    ],
+    [
+      1.0,
+      4.699832429320319e-23,
+      5.293955920339377e-23,
+      -0.06400000000000002
+    ],
+    [
+      0.0,
+      6.617444900424222e-24,
+      1.0,
+      -0.005000000000000032
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "bracket_base_mount_face": "aligned to gripper rear X=-40mm,150um assembly allowance",
+  "bracket_base_center_z_m": 0.0315,
+  "camera_rear_mount_native_z_m": -0.026,
+  "camera_CAD_hole_spacing_m": 0.04,
+  "bracket_hole_spacing_m": 0.039373417112465,
+  "bracket_hole_radius_m": [
+    0.0017363477113151939,
+    0.0017363473581892925
+  ],
+  "bolt_axis_to_hole_center_error_m": [
+    0.0003288639973270433,
+    0.00032886399732704846
+  ],
+  "estimated_M2p5_bolt_radial_clearance_m": [
+    0.00017305626754769872,
+    0.000173055914421792
+  ],
+  "camera_bracket_plane_allowance_m": 0.0001,
+  "camera_rgb_in_CAD": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.015
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      0.001
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "wrist_optical_forward": "CAD +Z, corrected virtual camera front, approximate RGB center not real extrinsic calibration",
+  "physical_pose_matches_photo_relation": true,
+  "physical_fit_certified": false,
+  "mount_screw_bodies_not_modeled": true,
+  "mesh_verification_pending": false,
+  "existing_datasets_changed": false,
+  "previous_camera_in_link6": [
+    [
+      -0.013653126373632911,
+      0.8320719530862088,
+      0.5544996456513998,
+      -0.09635125431679523
+    ],
+    [
+      -0.9998999094597668,
+      -0.013418874463573016,
+      -0.0044838455014586534,
+      0.0008679030251658032
+    ],
+    [
+      0.0037098790513563394,
+      -0.5545053639915786,
+      0.8321718801437545,
+      0.056621040996856706
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "user_requested_change": "Rotate camera body180deg around rear mounting normal, keep center and bracket fixed",
+  "body_center_unchanged": true,
+  "body_normal_unchanged": true,
+  "bracket_unchanged": true,
+  "mount_hole_centers_swapped": true,
+  "camera_center_shift_m": 0.0,
+  "hole_centers_before_link6": [
+    [
+      -0.12740968416545578,
+      0.0012528604974751884,
+      0.04607467939295066
+    ],
+    [
+      -0.09412680604200743,
+      0.0007161055189322679,
+      0.02389446483328752
+    ]
+  ],
+  "hole_centers_after_link6": [
+    [
+      -0.09412680604200743,
+      0.0007161055189322679,
+      0.02389446483328752
+    ],
+    [
+      -0.12740968416545578,
+      0.0012528604974751884,
+      0.04607467939295066
+    ]
+  ],
+  "render_verified": true,
+  "render_method": "actual USD geometry OSMesa raster; visual color estimates, no measured material response",
+  "closeup": "mount_closeup.png",
+  "global_preview": "global.png",
+  "mesh_check_summary": {
+    "proper_triangle_crossings": 71,
+    "other_visible_robot_bounds_separated": true
+  },
+  "mount_mesh_interference_detected": true,
+  "bracket_geometry_changed": true,
+  "bracket_geometry_SHA256": "99d48fc6584c9f1fdc6914b22d4c929de86da0f0c9f41fe909913b192e623809",
+  "bracket_change": "local4.42mm3 boolean edge relief; original mesh and mount holes retained",
+  "CAD_boolean_verification": {
+    "method": "OpenCascade exact STEP housing minus reconstructed watertight original bracket STL solid",
+    "original_bracket_volume_mm3": 26706.286319758285,
+    "relieved_bracket_volume_mm3": 26701.86686232656,
+    "removed_volume_mm3": 4.419457431726187,
+    "original_camera_intersection_volume_mm3": 4.381978489043818,
+    "remaining_camera_intersection_volume_mm3": 0.0,
+    "connected_solids_after_cut": 1,
+    "valid_BRep": true,
+    "camera_center_or_pose_changed": false,
+    "original_STL_preserved": true,
+    "corrected_bracket_mesh": "/home/ws3/wuzhe/biye_project/generated/cad/l515_bracket_relieved_v1.stl",
+    "new_bracket_manufacturing_model_not_certified_existing_hardware": true,
+    "reconstruction_from_triangulated_source": true
+  },
+  "mount_validation_basis": "zero exact CAD material overlap with rear housing; valid connected bracket solid; static pose only, not full robot sweep",
+  "new_bracket_geometry_is_engineering_fit_not_measured_hardware": true,
+  "mount_closeup_preview": "mount_closeup.png",
+  "overview_preview": "overview.png",
+  "appearance_source_scene": "piper_greenscreen_mount_final_v1.usda",
+  "appearance_source_scene_sha256": "12a254d690f1479f87b726afd7ae9fef5dc4697c6f89cacd9f44aea6bebdb8da",
+  "material_evidence": "materials.json",
+  "camera_appearance": "silver gray rear/side housing, black optical front window, dark seals and side cover; estimated colors",
+  "front_preview": "camera_front.png",
+  "note": "mesh_check_summary and mount_mesh_interference_detected describe the pre-relief intermediate mesh. Final static fit is described by CAD_boolean_verification."
+}

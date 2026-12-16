@@ -1,0 +1,4 @@
+# Embedded geometry contains very long generated arrays.
+single_arm_isaac45/generated/*.usda -diff
+single_arm_isaac45/sources/** -diff
+*.npz binary

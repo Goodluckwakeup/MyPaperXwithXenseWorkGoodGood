@@ -1,0 +1,169 @@
+{
+  "status": "assembled_reconstruction_pending_runtime_validation",
+  "presentation_pose": {
+    "status": "reconstructed_pose_not_historical_plan",
+    "q_rad": [
+      0.39043899061338366,
+      1.6550884821071419,
+      -0.8317394299413196,
+      9.775087180947039e-06,
+      0.8346509972162679,
+      0.39042560026631207
+    ],
+    "tcp_target_m": [
+      0.242975780755,
+      0.1,
+      0.0395
+    ],
+    "tcp_actual_fk": [
+      [
+        -0.9999999999999996,
+        2.1758809920502387e-08,
+        -1.9527455196236086e-08,
+        0.24297578579566065
+      ],
+      [
+        2.1758811530325772e-08,
+        0.9999999999999964,
+        -8.22136003422369e-08,
+        0.09999999700307698
+      ],
+      [
+        1.952745332647834e-08,
+        -8.221360068638332e-08,
+        -0.999999999999996,
+        0.03950000478388961
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "residual_norm": 1.155049096413058e-08,
+    "jaw_gap_m": 0.028
+  },
+  "layout": {
+    "revision": "rectangle_10cm_table_yaw90_vial_rack_focus",
+    "vial_sampling": {
+      "shape": "rectangle",
+      "distribution": "uniform_xy",
+      "center_xy_m": [
+        0.242975780755,
+        0.1
+      ],
+      "half_extent_xy_m": [
+        0.05,
+        0.05
+      ],
+      "initial_bottom_z_m": 0.0,
+      "show_boundary": true
+    },
+    "global_camera": {
+      "position_world_m": [
+        0.64,
+        0.38,
+        0.15
+      ],
+      "look_at_world_m": [
+        0.244,
+        0.015,
+        0.07
+      ],
+      "world_up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "focal_length_mm": 32.0,
+      "horizontal_aperture_mm": 20.955,
+      "vertical_aperture_mm": 15.71625,
+      "purpose": "low_angle_vial_rack_and_gripper_focus_for_real_camera_alignment"
+    },
+    "table": {
+      "center_xy_m": [
+        0.2,
+        0.0
+      ],
+      "size_local_xyz_m": [
+        1.2,
+        0.8,
+        0.05
+      ],
+      "yaw_degrees": 90.0,
+      "top_z_m": 0.0
+    }
+  },
+  "actual_contact": "G1WS CAD y=22.01470181317 mm",
+  "optical_inward_offset_m": 0.002069706,
+  "unverified": [
+    "mount fit and shell clearance",
+    "40mm bracket hole correction",
+    "rack support-to-mesh transform",
+    "wrist RGB extrinsic"
+  ],
+  "physics": {
+    "arm_joint_count": 6,
+    "finger_joint_count": 2,
+    "rack_collision": "triangle_mesh",
+    "robot_collision": "convexHull_per_mesh"
+  },
+  "sensor_frames": {
+    "left": [
+      [
+        4.4888852824285446e-08,
+        1.3268102311281282e-07,
+        0.9999999999999908,
+        0.24297579206394296
+      ],
+      [
+        -1.7458000592587878e-07,
+        0.9999999999999764,
+        -1.3268101523022935e-07,
+        0.06398526385393903
+      ],
+      [
+        -0.999999999999984,
+        -1.7457999999943828e-07,
+        4.488887599995688e-08,
+        0.06827691855090898
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        4.488885282428545e-08,
+        -1.3268102311281452e-07,
+        -0.9999999999999907,
+        0.24297580162087798
+      ],
+      [
+        -1.745800059258792e-07,
+        -0.9999999999999764,
+        1.3268101523022935e-07,
+        0.1360146674802773
+      ],
+      [
+        -0.9999999999999841,
+        1.7457999999943955e-07,
+        -4.4888875999956887e-08,
+        0.0682769059760157
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "historical_geometry_record": true,
+  "current_scene": "generated/piper_g1ws_scene.usda",
+  "current_mount_record": "evidence/final_mount.json"
+}

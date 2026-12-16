@@ -1,0 +1,495 @@
+{
+  "schema": "single_arm_greenscreen_isaac45_v1",
+  "files": [
+    {
+      "path": "scripts/audit_episode_geometry.py",
+      "bytes": 3560,
+      "sha256": "9ea31cb70390861cb6c00a0a222ee7debb3755602b670b1464d05d5cd62f460d"
+    },
+    {
+      "path": "scripts/build_test_plan.py",
+      "bytes": 2345,
+      "sha256": "347953b6e54e3f793206be6e280ac78d4e00cfec3b83588e51bac38614598cd9"
+    },
+    {
+      "path": "scripts/camera_warmup_gate.py",
+      "bytes": 1091,
+      "sha256": "9a8f4548ebf86eb6242e812241a11d5497e611b1489cf9ce7836c03ceba33faa"
+    },
+    {
+      "path": "scripts/check_fem.py",
+      "bytes": 100,
+      "sha256": "03bb8d152d3f5353e8958a6f8637b925d75a568726b25036615a29e09f98f7ea"
+    },
+    {
+      "path": "scripts/check_release.py",
+      "bytes": 850,
+      "sha256": "dadf97aef7cc005870a4dc9443583764af249d10b09ae1d390bb24b90f19ee73"
+    },
+    {
+      "path": "scripts/describe_episode.py",
+      "bytes": 5040,
+      "sha256": "48f88169ad53c53f1d354bb5f366f314b9173cbba101163eb458596d10fb72a7"
+    },
+    {
+      "path": "scripts/freeze.py",
+      "bytes": 481,
+      "sha256": "ed6da6a46536ea80337bd15172a52ab8f7ec14977e665a1938b53abc9a1f3c48"
+    },
+    {
+      "path": "scripts/piper.py",
+      "bytes": 6446,
+      "sha256": "005ffaabd3f25a6d701300309d6d25d5eec7bcb0462811dd0194890f461212fe"
+    },
+    {
+      "path": "scripts/piper_kinematics.py",
+      "bytes": 3484,
+      "sha256": "4951e6b925dbe08a2f13cdb984a1adf242b00824728362fb91964648f0e80114"
+    },
+    {
+      "path": "scripts/preview_episode.py",
+      "bytes": 2184,
+      "sha256": "e99bf6e288290727338fa9fe474dc23e67a5d52657675f74049a3718fef9a845"
+    },
+    {
+      "path": "scripts/probe_fem.py",
+      "bytes": 2849,
+      "sha256": "9f8e5a8c82c50ba358abde0d74d83acd6e18d35c5960916a5617c12b628bb953"
+    },
+    {
+      "path": "scripts/replay_episode_tactile.py",
+      "bytes": 5254,
+      "sha256": "8a55fabc7aaa0937461d303dd8b5249f2476d409661482d88f420aac9b978507"
+    },
+    {
+      "path": "scripts/review_capture_pending_fem.py",
+      "bytes": 8265,
+      "sha256": "84cf47f0260dc258bb551ac14ccf0ecdacc6a24dd9f9788d364dae03a72b90d5"
+    },
+    {
+      "path": "scripts/review_episode.py",
+      "bytes": 10048,
+      "sha256": "477cb42b2f37f892e22dd2179de58adb305b04355a5be955d448f2295a85afb0"
+    },
+    {
+      "path": "scripts/test_episode.py",
+      "bytes": 24254,
+      "sha256": "f0668d110dc0898bc8076b7d3a8e1346f8aa2ce3a38efecd478ea4bdaa127759"
+    },
+    {
+      "path": "scripts/view.py",
+      "bytes": 515,
+      "sha256": "585883c5c8fef4bae16e7b5523b397861e60f74cce02ab7a21bf5fb2d9391eb7"
+    },
+    {
+      "path": "config/cells50_rectangle_v1.json",
+      "bytes": 11456,
+      "sha256": "a02d4d1bdc0931131ca3f3beaa0fcf653d645cbfc6b7f459d33752f365d3f257"
+    },
+    {
+      "path": "config/grip_control.json",
+      "bytes": 199,
+      "sha256": "adb11962ac15df0ea9e00213785e491173269dbf64415d1d9f8dea88deeaeb24"
+    },
+    {
+      "path": "config/scene_layout.json",
+      "bytes": 896,
+      "sha256": "268b55254892c16450c7b64f5b7b27a0acd1a6d32e8592d9350d30fc07358e57"
+    },
+    {
+      "path": "config/task_success_policy.json",
+      "bytes": 598,
+      "sha256": "944e3d34256f05fc7fada71d061249a3631f3653eb917481bbbd773680749d87"
+    },
+    {
+      "path": "generated/assembly_manifest.json",
+      "bytes": 3595,
+      "sha256": "bd24e790474c91ba3a50997c04bd6ea964ebe5bd9c2e7fce5e53204c90371be4"
+    },
+    {
+      "path": "generated/piper_g1ws_scene.usda",
+      "bytes": 33825892,
+      "sha256": "df0d01ce71d5cffc57404b34fbbd54f85b527cd7301dd6f25336ba1889b0e452"
+    },
+    {
+      "path": "generated/presentation_pose.json",
+      "bytes": 809,
+      "sha256": "92af56087d41d760c0035a3f70a6c48cd57ff3e06e36f62f6b9532fa103ac974"
+    },
+    {
+      "path": "generated/rack_target_evidence.json",
+      "bytes": 11897,
+      "sha256": "912a5c00f39f23369c89d57ecff3a03ff56fdec594adacca58c74e0bd9c0cc16"
+    },
+    {
+      "path": "generated/wood.png",
+      "bytes": 1180463,
+      "sha256": "e1ef6de14c0b3f355a8e85e6742677d71cf055db113cef3d3644041fe66c2b31"
+    },
+    {
+      "path": "sources/piper_ros/LICENSE",
+      "bytes": 1065,
+      "sha256": "e32d78fd3761052ab0b2bb42fef8a7a9ad3f298d315d305333c349d2aff1f134"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/CMakeLists.txt",
+      "bytes": 295,
+      "sha256": "672328fed8381f31326ab35732e169f51eef4d176f0ebd74621d95f706e103ec"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/launch/piper_no_gripper/display_no_gripper_urdf.launch",
+      "bytes": 602,
+      "sha256": "876f9d432ed4216bbaaf6c6a33416de9deefa4a21eb292a45ca93ea3fbe5e8f3"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/launch/piper_no_gripper/display_no_gripper_xacro.launch",
+      "bytes": 603,
+      "sha256": "425462bb9b63f241a694dbbd51fa71e4e99555ab7f9ca805b3033fe6538d8d3e"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/launch/piper_with_gripper/display_urdf.launch",
+      "bytes": 867,
+      "sha256": "11a7dd2ec0aed2d5b5dadba06c311a9a8073216ca40435c4ffc4088af2ee29cb"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/launch/piper_with_gripper/display_urdf_new.launch",
+      "bytes": 859,
+      "sha256": "724495d999ed58635197b6051179705b69dfbd081f11104fe3b883f57fc4cea7"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/launch/piper_with_gripper/display_xacro.launch",
+      "bytes": 688,
+      "sha256": "98e28ad3820acc9396d9071c84a1d08e811d2a8a4bb0c9e28dfcf07b753f1be5"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/base_link.STL",
+      "bytes": 607384,
+      "sha256": "fd4a3d6d0266205fe3f725f048645be66592c23564db22e08b0807d5569b2c64"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/base_link.dae",
+      "bytes": 934237,
+      "sha256": "3c9a5f47db03dfbaa75fc2a98135bd5c7d0e3661c2a601b7372bd04e3cfdb689"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/camera.dae",
+      "bytes": 7448010,
+      "sha256": "1b8f617228ef57daaf16af6854e16a748b83d0354db908ddf9b83ef6d4f11b63"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/camera_v2.dae",
+      "bytes": 5276066,
+      "sha256": "4e279c1d30b6424f883dc8da9f6b8f833848ebc085bfb3b92475af40bb36fe8a"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/camera_v3.dae",
+      "bytes": 5280711,
+      "sha256": "c5b74840458937912aea866ca1f50d3eed6417aa390ad7066739415ba5bdcdd4"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/gripper_base_100_v2.dae",
+      "bytes": 3759853,
+      "sha256": "cb4e20bf4c7ae757b5ef8f73518229a6d7c5247c8da987410ffe418f58bc9bed"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/link1.dae",
+      "bytes": 1756520,
+      "sha256": "2bb0e08b05a4de1a1c3f073c59dde29335ba3cec9a020e0a09735108c0420b28"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/link2.dae",
+      "bytes": 6053490,
+      "sha256": "64e70cd8927b3f4d23f056f978e3f1004ca8d6f6a01843ef6a5e08075be2c6f3"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/link3.dae",
+      "bytes": 4869700,
+      "sha256": "c3f3f592868362852da55bdfc6fdbbfeef653bb8e226721dbdd448161f298d04"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/link4.dae",
+      "bytes": 1189463,
+      "sha256": "d74c2f686f8e42e0b71044afa29f2726cddfb346f4e2d92f8566489be5882a14"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/link5.dae",
+      "bytes": 1981489,
+      "sha256": "cb463d5e034adb780fea4a0b7d716d1b3b1de1535c728d747a3370bc347f95e2"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/link6.dae",
+      "bytes": 1872101,
+      "sha256": "397e24f536d1f0827ab79adce41af87c016d5869098601284eefe8748510cda6"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/link7.dae",
+      "bytes": 162800,
+      "sha256": "7534447abb248829c447a8e19d84c6fb3903ab70ebc32dfd164abcc4099fc74a"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/dae/link8.dae",
+      "bytes": 167576,
+      "sha256": "662d36ce7edf3e1cbb887302f4499a76aff75ccf1996730fa63f2a30f749adda"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/gripper_base.STL",
+      "bytes": 649484,
+      "sha256": "2895bfa6f1eef2d0ad2cb9dfdedd5f6c760ec07388bcde2b4d1e412e1189c9cb"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/gripper_base.dae",
+      "bytes": 5799001,
+      "sha256": "5548e0fc32883686f230920cfa8232d8a33b266fd19b4796b8031273ad0d4ac1"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/gripper_base_100.dae",
+      "bytes": 3759211,
+      "sha256": "97bd08179acdf4950ebade9fd618324f66ecec642efb164300d5a2a6c047852a"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/gripper_base_100_v2.dae",
+      "bytes": 3759505,
+      "sha256": "b5dd490ade6a0fea939e43d490106d09f90a5de5e5bab55e2ff139925f2e47ab"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/link1.STL",
+      "bytes": 447784,
+      "sha256": "9ee6e1d67c0241f42a0dbaf5c676d19230375ed078ee1943bb8c4c37ab303d14"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/link2.STL",
+      "bytes": 3658384,
+      "sha256": "0d37675b699b643f2e15348de99aed535fac10dc5f09a79b8e4b0acfaf4e0378"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/link3.STL",
+      "bytes": 1845784,
+      "sha256": "e8ae51f17c0c7f6d67b753922e2cc269f5e8372a65734f859231639a64fe8fad"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/link4.STL",
+      "bytes": 877984,
+      "sha256": "efa33022976218f246f736a6133494b5d0e5486e8b50b52900c42f285ae85558"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/link5.STL",
+      "bytes": 833684,
+      "sha256": "a1c69d1c7f6f8c60e2c82331c0f444725200ed4053d3e5ec23aa82cb5db5b29f"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/link6.STL",
+      "bytes": 58884,
+      "sha256": "88374973bc3bd9e7389b5853cd6e555af9731c30b658b1ee6f85be34a126cb92"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/link7.STL",
+      "bytes": 104384,
+      "sha256": "475a7d8db056524d7659fadf5a2c307d62791047b6214d733dfc7846ed1c613d"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/meshes/link8.STL",
+      "bytes": 104384,
+      "sha256": "3f88d534a85e28a33ef7d2061adacbd1d25214aa9325f9e464aad0f9e4b74606"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/mujoco_model/piper_description.xml",
+      "bytes": 6268,
+      "sha256": "964896663baf7542380b38d7e542457e8bc1de051563b59756a3e0959d8efd8f"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/mujoco_model/piper_no_gripper_description.xml",
+      "bytes": 4483,
+      "sha256": "548567b7626194b68199d80bf27c8942e494f80436be0a04b55f9bfb3854d8f6"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/package.xml",
+      "bytes": 666,
+      "sha256": "f0178fdea2f0007561905bea21d54d6811207470cedef2d2c01ea8c56575105e"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/rviz/piper_ctrl.rviz",
+      "bytes": 5598,
+      "sha256": "4066755d9c6542216591e4c44e832793d1e08a54701874a0cb49e9ab946024f4"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/rviz/piper_no_gripper.rviz",
+      "bytes": 5692,
+      "sha256": "e243b25c9d1cd6c1c451f918645b9438d177b8a32efc192454c266ad83f4a6b7"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/compile",
+      "bytes": 13394,
+      "sha256": "46d644020b4dd1503880bf9450aabfa2f6e8535c16d9655e61940a55dd10be85"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description.csv",
+      "bytes": 5276,
+      "sha256": "76744e6c6aef5937319c1bf87d9f49f3dc33e5021d4cb1c5e3032f26d19fa35a"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description.urdf",
+      "bytes": 13435,
+      "sha256": "c1a5c29ae9b91160557ed02bddd47365a71f0eb1653abb4997eb34f124021486"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description.xacro",
+      "bytes": 15486,
+      "sha256": "8ffba61797e55ee8da4afa0710c14a0ad43fcd076d05b10f08857d4f7cecad2f"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description_gazebo.xacro",
+      "bytes": 15478,
+      "sha256": "c554133d33c6854e0573f5c3b2b59064d62bcab0a553860506229dda47b1d1b6"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description_left.xacro",
+      "bytes": 12518,
+      "sha256": "725945f752b2db105dfd929c140ac8091671b7facaa28d2d99fcb9e5fc5be678"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description_old.urdf",
+      "bytes": 13240,
+      "sha256": "7d10b29a675235007ed9bcbfccd61874ee9d2d3fefb7b96a2b9e5e28026735bb"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description_right.xacro",
+      "bytes": 12563,
+      "sha256": "75c78896e4774dfdfb4fee6c623c70276961c413d52983da2123a9f6a81b05bf"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description_v100.urdf",
+      "bytes": 11722,
+      "sha256": "f45e318ad58339945e5845f4e7a6db22dd334c1f8d4f1f1004285b6fd3be8529"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description_v100_camera.urdf",
+      "bytes": 15536,
+      "sha256": "5d4174eeb96d445f32071a6582ae7b340fa23b91d84da1e807a7cc92e58e2739"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description_with_camera.xacro",
+      "bytes": 11694,
+      "sha256": "b0b62dbf5ad281180211801457dc2ac28c069e4070352b7d35a531a237fc12e8"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description_with_camera_left.xacro",
+      "bytes": 12193,
+      "sha256": "ac22707772a9194ce61a1f2f6599dc18e6dc6ab4a316428564f3658c00bb68b3"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_description_with_camera_right.xacro",
+      "bytes": 12194,
+      "sha256": "a96f48991b604969d0f8781fefb84ef184f0b2e4ac84842044a5431d1f7173b7"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_no_gripper_description.csv",
+      "bytes": 4238,
+      "sha256": "9b10934a8b0acbdb1bf7344ec4c5f4746a26cbe680b9c0258339a3a0dbd25080"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_no_gripper_description.urdf",
+      "bytes": 9572,
+      "sha256": "555f61b6d6ec6950d87269798b3f34552387fcf8c31234660827f5c6743a9c66"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_no_gripper_description.xacro",
+      "bytes": 10693,
+      "sha256": "4da93401e555419f35be1c9779e4fa559f9fbebef7c49665a3b77cff94327524"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_no_gripper_description_gazebo.xacro",
+      "bytes": 10696,
+      "sha256": "a07975cbcb6741145b2194d5c7e6c24386f08541cfa36686cd58d02f8e85dd1d"
+    },
+    {
+      "path": "sources/piper_ros/src/piper_description/urdf/piper_no_gripper_description_old.urdf",
+      "bytes": 9379,
+      "sha256": "e469b5bc638f7876e3f8c6ecdc99cf09671a30855d002af85ec9d9ff5d6d7c12"
+    },
+    {
+      "path": "evidence/fem_probe/left_baseline.npz",
+      "bytes": 388092,
+      "sha256": "9081bcba1e75aff21fd2c25b323d2c2e71d5ee783adc591009660e0e1e899b7e"
+    },
+    {
+      "path": "evidence/fem_probe/left_baseline.png",
+      "bytes": 230301,
+      "sha256": "397635c4e711277c7f45c369448dae943e3df6829a443b5917687039653bc468"
+    },
+    {
+      "path": "evidence/fem_probe/left_contact.npz",
+      "bytes": 436070,
+      "sha256": "33162a4f7884772d5930f2ee0f565195b82f2d9e2c58f689c49f9db25ed5408e"
+    },
+    {
+      "path": "evidence/fem_probe/left_contact.png",
+      "bytes": 238541,
+      "sha256": "081ea3589f4e6ba76554909230cea5513e1c3251d8f05ae4442b3f1754df43c6"
+    },
+    {
+      "path": "evidence/fem_probe/left_release.npz",
+      "bytes": 388098,
+      "sha256": "0b9eb4122ad542939c5722dd3644b87faf313cac058971497a2b6a4e329a0586"
+    },
+    {
+      "path": "evidence/fem_probe/left_release.png",
+      "bytes": 230301,
+      "sha256": "397635c4e711277c7f45c369448dae943e3df6829a443b5917687039653bc468"
+    },
+    {
+      "path": "evidence/fem_probe/result.json",
+      "bytes": 2178,
+      "sha256": "3b983f49b8837d5d9f36101a4d5c3bcf2aae7a25b113b3f8cab22f047700723a"
+    },
+    {
+      "path": "evidence/fem_probe/right_baseline.npz",
+      "bytes": 388092,
+      "sha256": "9081bcba1e75aff21fd2c25b323d2c2e71d5ee783adc591009660e0e1e899b7e"
+    },
+    {
+      "path": "evidence/fem_probe/right_baseline.png",
+      "bytes": 230301,
+      "sha256": "397635c4e711277c7f45c369448dae943e3df6829a443b5917687039653bc468"
+    },
+    {
+      "path": "evidence/fem_probe/right_contact.npz",
+      "bytes": 436070,
+      "sha256": "33162a4f7884772d5930f2ee0f565195b82f2d9e2c58f689c49f9db25ed5408e"
+    },
+    {
+      "path": "evidence/fem_probe/right_contact.png",
+      "bytes": 238541,
+      "sha256": "081ea3589f4e6ba76554909230cea5513e1c3251d8f05ae4442b3f1754df43c6"
+    },
+    {
+      "path": "evidence/fem_probe/right_release.npz",
+      "bytes": 388098,
+      "sha256": "0b9eb4122ad542939c5722dd3644b87faf313cac058971497a2b6a4e329a0586"
+    },
+    {
+      "path": "evidence/fem_probe/right_release.png",
+      "bytes": 230301,
+      "sha256": "397635c4e711277c7f45c369448dae943e3df6829a443b5917687039653bc468"
+    },
+    {
+      "path": "evidence/final_mount.json",
+      "bytes": 6602,
+      "sha256": "8d92bc561a05a2938983a28dca9f57d4b8c66441044e731e4f5ce114d6283a49"
+    },
+    {
+      "path": "evidence/global_camera_alignment.json",
+      "bytes": 227,
+      "sha256": "bfeeb46fe2b5999394ba06a29223356b2cbcd21e732f3521a6a552ad9697724a"
+    },
+    {
+      "path": "evidence/tactile_requirements.txt",
+      "bytes": 602,
+      "sha256": "727d0f9ce468fdb8dfca91485ec65bab793aa118a585175a276ed9a9e18d9be1"
+    },
+    {
+      "path": "evidence/xensesim_archive.json",
+      "bytes": 347,
+      "sha256": "58b3473c6c40a5212f54566d65a85ff3c80492aa3a73df2bdee8bdc10a00b9bd"
+    }
+  ]
+}

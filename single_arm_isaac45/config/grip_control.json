@@ -1,0 +1,8 @@
+{
+  "name": "preload_k9000_gap10p4_limit10",
+  "stiffness_N_per_m": 9000.0,
+  "damping_Ns_per_m": 100.0,
+  "max_force_N_per_finger": 10.0,
+  "closed_gap_m": 0.0104,
+  "physical_calibration": false
+}

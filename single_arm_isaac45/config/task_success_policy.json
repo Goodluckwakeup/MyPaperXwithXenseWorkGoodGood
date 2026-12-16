@@ -1,0 +1,16 @@
+{
+  "schema": "task_completion_policy_v1",
+  "user_instruction": "以后都是这个要求只要完成任务就不要报错",
+  "task_success_basis": "actual insertion, opening, withdrawal and final task-state checks",
+  "nonblocking_diagnostics": [
+    "slip_under_0_5mm",
+    "loaded_upper_band_contact",
+    "shell_rack_clearance_2mm",
+    "withdrawal_40mm",
+    "axis_at_rim"
+  ],
+  "capture_integrity_checks_required": true,
+  "never_mask_incomplete_task_or_missing_corrupt_data": true,
+  "deferred_FEM_is_not_a_failure": true,
+  "task_success_does_not_imply_production_qualification": true
+}

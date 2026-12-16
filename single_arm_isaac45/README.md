@@ -1,0 +1,68 @@
+# 单臂 Piper + G1-WS 绿幕采集工程
+
+本目录合并了单臂最终外观和已跑过历史 50 点的采集修复。使用标准 Piper 六轴、双指 G1-WS、银灰/黑色 L515、修正后的相机孔位和避让支架、白桌、绿色背景。这里没有双臂实验台。
+
+支持 Linux x86_64、Isaac Sim 4.5.0 独立安装版及其 Python 3.10。场景打开与 RGB/光学深度采集使用 Isaac 自带依赖。FEM 另使用已有的 Xense Sim 4.5 SDK、G1-WS 资源和兼容 Python 环境。硬件 xensesdk 不提供 FemSensor。本机已用版本为 isaac_xensesim_dist_v1.1.0。
+
+## 打开场景与采集
+
+在本目录运行，安装目录可任意更改。
+
+```bash
+export ISAAC_ROOT=/你的路径/isaacsim45
+python3 scripts/piper.py check
+python3 scripts/piper.py view
+python3 scripts/piper.py capture --cell 27 --output "$PWD/outputs/test"
+```
+
+也可以在 Isaac Sim 4.5 的 File / Open 中打开 `generated/piper_g1ws_scene.usda`。场景的机器人和物体网格已内嵌，贴图为相对路径，复制整个目录即可。采集需要上面的 capture 命令，GUI 中播放场景不会自动生成数据。
+
+50 点沿用 `config/cells50_rectangle_v1.json`，在 X/Y 各 ±5cm 的正方形内采样，重试不重抽。
+
+```bash
+python3 scripts/piper.py batch --output /你的数据盘/greenscreen50
+# 仅指定几个点
+python3 scripts/piper.py batch --cells 27 0 1 --output /你的数据盘/test3
+# SSH 断开后继续运行，并写实时日志
+nohup python3 -u scripts/piper.py batch --output /你的数据盘/greenscreen50 > batch.log 2>&1 < /dev/null &
+tail -f batch.log
+```
+
+每个 cell 写独立目录，已有完整回执会逐文件核对后跳过。失败或部分目录保留并停止，不会静默覆盖。排查后用新输出目录重试相同 cell。批次有目录级互斥锁，两个采集任务不要使用同一 GPU 同时启动。
+
+## 使用已有 Xense Sim
+
+`XENSE_ROOT` 指向含 `pip_prebundle` 子目录的 `xense-sim4.5` 目录。`TACTILE_PYTHON` 指向已能使用该 SDK 的 Python 3.10。SDK 通过 PYTHONPATH 加载，不需要复制进 Git 仓库。
+
+```bash
+export XENSE_ROOT=/你的路径/xense-sim4.5
+export TACTILE_PYTHON=/你的路径/触觉环境/bin/python
+python3 scripts/piper.py check
+python3 scripts/piper.py fem --episode "$PWD/outputs/test/cell27/episode"
+```
+
+依赖基准为 NumPy 1.26.4、SciPy 1.14.1、Pillow 11.2.1、PySide6 6.8.1.1，以及 SDK 随附的 glfw、PyOpenGL、cypack 等。系统需要 OSMesa/libglapi，GLFW 需支持 null platform。复用已调通环境时不用重新安装。若图形库不在系统搜索路径，可以设置 `OSMESA_LIBRARY_DIR=/包含libOSMesa.so.8和libglapi.so.0的目录`。不覆盖 Isaac 自带依赖。
+
+已有 SDK 的实际资源和 Python ABI 仍由 check 检查。`evidence/tactile_requirements.txt` 是旧环境记录，部分包与采集无关，不作为自动安装清单。SDK 获取入口为 https://www.xenserobotics.com/about/371 ，厂商许可禁止未经许可再分发，因此本库不包含其二进制。
+
+FEM 使用左右两个持久实例，按帧逐侧处理，每侧每观测保持 10 次 step(nstep=3)+update。完整输出包括 RGB、marker、force，接触与释放检查后生成并逐文件回读 tar.gz。四路预览可在触觉完成后用 `preview_episode.py --episode ...` 生成，需要 PATH 中有 FFmpeg。
+
+## 数据契约
+
+每条 26.5 秒，物理 240Hz、观测 30Hz，6361 状态点、6360 条实际命令、796 帧含 t0。关节为 6 臂加 2 指。保留真实状态、请求 TCP、命令 FK、实际相机/物体变换、物理步回调及 float32 dt 时钟验证。
+
+抓取 TCP 高度 41.5mm，闭合目标间距 10.4mm，刚度 9000N/m，每指驱动上限 10N。t12 根据真实抓持关系修正 TCP，12–15 秒平滑融合，23.5–25.5 秒撤离逐步释放抓持姿态修正。
+
+完成插入、开爪、撤离即按任务检查记成功。滑动、额外壳架余量等诊断单独保存。缺帧、时钟错误、数据损坏不会被改成成功。capture 完成时仍为 captured_pending_fem。触觉仍带 experimental_virtual_gel、uncalibrated，production_accepted=False，不能把仿真资格当真实硬件标定。
+
+## 发布与验证范围
+
+`release_manifest.json` 固定代码、配置、网格和运行证据哈希。CLI 启动先校验。自己改动源码或场景后需运行 `python3 scripts/freeze.py` 生成新的清单，并重新验证。
+
+最新单臂场景来自 piper_greenscreen_l515_materials_v1。相机安装位置与 180 度孔位调转、局部 CAD 避让均保留。腕部相机光心是工程估计，尚未实机标定。源场景的整体碰撞扫掠未完整认证。旧 50 条是房间背景数据，不能视为本绿幕版本已生成的 50 条。
+
+实际运行记录见 `validation/`。cell27 已在 Isaac Sim 4.5.0 完成完整物理及 RGB/光学深度采集，6360 命令、796 帧、任务与采集检查通过。左右 FemSensor 已完成独立合成输入接触/释放探测，此项只验证 SDK。完整新场景 FEM 回放的状态以 validation 中新增的结果为准。验证机器以外的驱动、系统库和 SDK 版本仍需通过 check 和一条完整采集测试。本项目不承诺任意装有 Isaac 的电脑都无需配置即可运行。
+
+![新场景的全局观测，转运结束](validation/global_t15.png)
+
+![修正安装后的腕部观测](validation/wrist_t15.png)
