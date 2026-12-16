@@ -22,6 +22,9 @@ identity['rigid_contact_report']=args.contact_report
 if args.cell>=0:
     manifest=root/'config/cells50_rectangle_v1.json';cells=json.loads(manifest.read_text());assert cells['cells'][args.cell]['xy_m']==config['initial_xy_m']
     identity['sampling_manifest_sha256']=hashlib.sha256(manifest.read_bytes()).hexdigest()
+from render_profile import selected_profile
+render_profile=selected_profile()
+identity['render_profile']=render_profile
 (out/'identity.json').write_text(json.dumps(identity,indent=2)+'\n')
 app=None;observations=[];issued=0;calibration=None;failure=None;stage_name='initialization';started=time.monotonic()
 result={'status':'initializing','task_success':False,'raw_complete':False,'dataset_eligible':False,'production_accepted':False,'accepted_episodes':0,'state_only':args.state_only}
@@ -30,6 +33,7 @@ try:
     launch={'headless':True,'width':640,'height':480,'renderer':'RayTracedLighting','multi_gpu':False,'anti_aliasing':0,'limit_cpu_threads':8,'create_new_stage':False,
             'active_gpu':int(os.environ.get('PIPER_GPU_INDEX','0')),'physics_gpu':int(os.environ.get('PIPER_GPU_INDEX','0')),
             'extra_args':['--/app/hydraEngine/waitIdle=true','--/app/updateOrder/checkForHydraRenderComplete=1000']}
+    if not args.state_only:launch.update(render_profile['settings'])
     # Use the verified official rendering experience when collecting cameras.
     # The experimental minimal experience can return empty render products.
     experience=''
@@ -40,6 +44,7 @@ try:
             experience=kitfile.name
     try:
         app=SimulationApp(launch,experience=experience)
+        (out/'render_profile.json').write_text(json.dumps(dict(requested=render_profile,state_only=args.state_only,launcher_renderer=launch['renderer'],launcher_anti_aliasing=launch['anti_aliasing']),indent=2)+'\n')
     finally:
         if experience:Path(experience).unlink(missing_ok=True)
     import numpy as np

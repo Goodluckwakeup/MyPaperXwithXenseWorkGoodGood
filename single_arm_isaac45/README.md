@@ -91,3 +91,5 @@ nohup python3 -u scripts/batch.py fem --workers 4 --output /你的数据盘/gree
 ## Slurm 集群
 
 使用 [Slurm 提交说明](slurm/README.md)，包含四个单卡数组采集任务和独立 CPU FEM 作业。集群 partition/account 与路径由目标环境指定。
+
+48GB显存机器的可选生产画质设置见 [高画质采集](高画质采集.md)。配置为候选，尚未在48GB GPU实测。

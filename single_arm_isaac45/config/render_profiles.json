@@ -1,0 +1,15 @@
+{
+  "baseline": {
+    "renderer": "RayTracedLighting",
+    "anti_aliasing": 0
+  },
+  "production_pt64": {
+    "renderer": "PathTracing",
+    "anti_aliasing": 2,
+    "samples_per_pixel_per_frame": 64,
+    "denoiser": true,
+    "max_bounces": 6,
+    "max_specular_transmission_bounces": 6,
+    "max_volume_bounces": 4
+  }
+}

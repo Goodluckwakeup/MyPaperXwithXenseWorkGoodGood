@@ -1,6 +1,7 @@
 """Portable single-arm CLI. Run with system Python 3.10+, never edits installations."""
 import argparse, os, sys, subprocess, json, time, hashlib, fcntl
 from pathlib import Path
+from render_profile import selected_profile
 ROOT=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('action',choices=['check','view','capture','fem','batch'])
@@ -46,6 +47,7 @@ def capture(cell):
     folder=a.output/f'cell{cell:02}'
     if (folder/'capture_receipt.json').exists():
         receipt=json.loads((folder/'capture_receipt.json').read_text())
+        if receipt.get('render_profile_sha256')!=selected_profile()['sha256']:raise RuntimeError('Resume render profile changed; use a new output directory')
         for item in receipt['files']:
             if digest(folder/item['path'])!=item['sha256']:raise RuntimeError('Resume hash mismatch '+item['path'])
         if receipt['scene_sha256']!=digest(ROOT/'generated/piper_g1ws_scene.usda'):raise RuntimeError('Resume scene changed')
@@ -59,7 +61,7 @@ def capture(cell):
     report=json.loads((folder/'episode_capture_review/result_task_success_v1.json').read_text())
     if not report['capture_data_valid']:raise RuntimeError('Capture validation failed')
     files=[dict(path=str(q.relative_to(folder)),sha256=digest(q)) for q in folder.rglob('*') if q.is_file()]
-    receipt=dict(cell=cell,scene_sha256=digest(ROOT/'generated/piper_g1ws_scene.usda'),files=files,status='captured_pending_fem')
+    receipt=dict(cell=cell,render_profile_sha256=selected_profile()['sha256'],scene_sha256=digest(ROOT/'generated/piper_g1ws_scene.usda'),files=files,status='captured_pending_fem')
     temp=folder/'receipt.tmp';temp.write_text(json.dumps(receipt,indent=2));temp.replace(folder/'capture_receipt.json')
 verify()
 if a.action=='check':

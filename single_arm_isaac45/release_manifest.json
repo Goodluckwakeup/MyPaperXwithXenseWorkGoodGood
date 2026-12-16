@@ -38,8 +38,8 @@
     },
     {
       "path": "scripts/describe_episode.py",
-      "bytes": 5098,
-      "sha256": "8ac792f8300a3fc9bc2cf376b955bda73d1b177d1871b636bb30c5d274f6d9d8"
+      "bytes": 5214,
+      "sha256": "3433988de78f10799bb782e3134bc756cdd884f3ec65836ab8d5219ee2e216cb"
     },
     {
       "path": "scripts/freeze.py",
@@ -53,8 +53,8 @@
     },
     {
       "path": "scripts/piper.py",
-      "bytes": 6446,
-      "sha256": "005ffaabd3f25a6d701300309d6d25d5eec7bcb0462811dd0194890f461212fe"
+      "bytes": 6699,
+      "sha256": "0f23b17651e9766602121e961d223a314ed43fe07205de8e7e17e7f1d82899b6"
     },
     {
       "path": "scripts/piper_kinematics.py",
@@ -70,6 +70,11 @@
       "path": "scripts/probe_fem.py",
       "bytes": 2849,
       "sha256": "9f8e5a8c82c50ba358abde0d74d83acd6e18d35c5960916a5617c12b628bb953"
+    },
+    {
+      "path": "scripts/render_profile.py",
+      "bytes": 568,
+      "sha256": "5b2c39650d6b5e9b3a8495137a156945f6ec32d1ef18a92898a53c8094463ace"
     },
     {
       "path": "scripts/render_scene_opengl.py",
@@ -98,8 +103,8 @@
     },
     {
       "path": "scripts/test_episode.py",
-      "bytes": 24794,
-      "sha256": "a86903a29651290f17025e3c38933662fab771be416a2e14e958edeb2bc17b9b"
+      "bytes": 25199,
+      "sha256": "e4a7d128a706977cab089a7a283ac9bb830235df6df845d4e36770cfbc1e8dad"
     },
     {
       "path": "scripts/view.py",
@@ -120,6 +125,11 @@
       "path": "config/piper_physics.kit",
       "bytes": 546,
       "sha256": "a9277519b2a471ad3a9d8b3f067015297266de62d6d4a81f7e44f46502ef5e13"
+    },
+    {
+      "path": "config/render_profiles.json",
+      "bytes": 322,
+      "sha256": "6583f79a016bb8955802da0bffb70986d011225c3858b7b1532ebf4ce0719500"
     },
     {
       "path": "config/robot_base.json",
