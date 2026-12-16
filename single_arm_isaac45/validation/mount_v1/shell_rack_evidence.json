@@ -1,0 +1,10 @@
+{
+  "method": "conservative_actual_joint_shell_vertex_bounds",
+  "overlapping_samples": 1176,
+  "min_vertical_clearance_when_xy_overlap_m": 0.003255229142443153,
+  "all_shells_above_rack_when_xy_overlap": true,
+  "final_min_shell_height_above_rack_m": 0.08326707789153003,
+  "max_fk_vs_actual_tcp_position_error_m": 2.3407132525907648e-07,
+  "scope": "sensor housings and adapters only; L515/bracket collision fidelity remains unverified",
+  "complete_geometry_certification": false
+}

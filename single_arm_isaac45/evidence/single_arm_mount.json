@@ -1,0 +1,32 @@
+{
+  "source": "dual_piper_lab /World/Bench/MountRight",
+  "template_sha256": "49b76254bc522ddef4610655028846e0914c585f3e8c4e88a83912e0d4e1e8a9",
+  "plate_dimensions_m": [
+    0.1,
+    0.26,
+    0.009
+  ],
+  "plate_world_bounds_m": [
+    [
+      -0.0585,
+      -0.13,
+      0
+    ],
+    [
+      0.0415,
+      0.13,
+      0.009
+    ]
+  ],
+  "robot_base_world_m": [
+    0,
+    0,
+    0.009
+  ],
+  "single_table_thickness_m": 0.05,
+  "donor_table_thickness_m": 0.025,
+  "lower_clamp_adjustment_m": -0.025,
+  "back_clamp_extension_m": 0.025,
+  "world_targets_unchanged": true,
+  "geometry": "copied dual-lab simplified fixtures, not hardware manufacturing certification"
+}

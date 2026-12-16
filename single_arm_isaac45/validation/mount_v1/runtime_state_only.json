@@ -1,0 +1,32 @@
+{
+  "status": "diagnostic_completed",
+  "task_success": true,
+  "raw_complete": false,
+  "dataset_eligible": false,
+  "production_accepted": false,
+  "accepted_episodes": 0,
+  "state_only": true,
+  "checks": {
+    "initial_identity": true,
+    "lift_verified": true,
+    "final_xy_under_0_45mm": true,
+    "final_height_under_2mm": true,
+    "final_tilt_under_5deg": true,
+    "final_motion_under_1mm": true,
+    "gripper_open": true
+  },
+  "final_xy_error_max_m": 0.00010227415794980134,
+  "final_height_error_max_m": 7.468938827514919e-06,
+  "final_tilt_max_deg": 0.5181794040283658,
+  "commands_issued": 6360,
+  "observations": 796,
+  "wall_seconds": 36.04705693619326,
+  "missing_modalities": [
+    "global_rgb",
+    "wrist_rgb",
+    "left_tactile",
+    "right_tactile"
+  ],
+  "archive_verified": false,
+  "clock_and_state_complete": true
+}

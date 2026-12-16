@@ -1,5 +1,5 @@
 {
-  "revision": "greenscreen_corrected_mount_release_v1",
+  "revision": "greenscreen_mount_plate_v1",
   "vial_sampling": {
     "shape": "rectangle",
     "distribution": "uniform_xy",
@@ -47,5 +47,10 @@
     ],
     "yaw_degrees": 90.0,
     "top_z_m": 0.0
-  }
+  },
+  "robot_base_world_m": [
+    0,
+    0,
+    0.009
+  ]
 }

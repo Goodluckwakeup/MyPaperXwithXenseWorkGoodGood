@@ -1,0 +1,10 @@
+{
+  "physics_hz": 240,
+  "capture_hz": 30,
+  "stride": 8,
+  "actual_dt_s": 0.004166666883975267,
+  "start_time_s": 0.020833334419876337,
+  "start_step": 5,
+  "warmup_steps": 3,
+  "isaac45_existing_scene_registration_repaired": true
+}

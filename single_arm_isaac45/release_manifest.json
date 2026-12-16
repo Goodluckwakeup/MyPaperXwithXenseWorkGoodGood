@@ -27,19 +27,29 @@
       "sha256": "03bb8d152d3f5353e8958a6f8637b925d75a568726b25036615a29e09f98f7ea"
     },
     {
+      "path": "scripts/check_mount.py",
+      "bytes": 1779,
+      "sha256": "e1c4a6a23e8c9684c75d9fd5dccdfc7633f3cce93253e043468b2953d130a0e5"
+    },
+    {
       "path": "scripts/check_release.py",
       "bytes": 850,
       "sha256": "dadf97aef7cc005870a4dc9443583764af249d10b09ae1d390bb24b90f19ee73"
     },
     {
       "path": "scripts/describe_episode.py",
-      "bytes": 5040,
-      "sha256": "48f88169ad53c53f1d354bb5f366f314b9173cbba101163eb458596d10fb72a7"
+      "bytes": 5098,
+      "sha256": "8ac792f8300a3fc9bc2cf376b955bda73d1b177d1871b636bb30c5d274f6d9d8"
     },
     {
       "path": "scripts/freeze.py",
       "bytes": 489,
       "sha256": "ded87e76ca0074b14d5b7e64d12ae0f7fd5becb74b4f6159d3a30e88da6ffbe7"
+    },
+    {
+      "path": "scripts/install_mount.py",
+      "bytes": 2621,
+      "sha256": "bca34e22076a907a686864ce28c45a05f3f8bd54b50a6f564c83cc8e6c8a28c7"
     },
     {
       "path": "scripts/piper.py",
@@ -48,8 +58,8 @@
     },
     {
       "path": "scripts/piper_kinematics.py",
-      "bytes": 3484,
-      "sha256": "4951e6b925dbe08a2f13cdb984a1adf242b00824728362fb91964648f0e80114"
+      "bytes": 3640,
+      "sha256": "23f5871661095923a04e25fa6394134edca9f0326a1708b9900a826dcb180ea3"
     },
     {
       "path": "scripts/preview_episode.py",
@@ -60,6 +70,11 @@
       "path": "scripts/probe_fem.py",
       "bytes": 2849,
       "sha256": "9f8e5a8c82c50ba358abde0d74d83acd6e18d35c5960916a5617c12b628bb953"
+    },
+    {
+      "path": "scripts/render_scene_opengl.py",
+      "bytes": 7268,
+      "sha256": "aacea733a2311e44e78f99ffef361b357a94e011d2167bd16147d64ac07deb51"
     },
     {
       "path": "scripts/replay_episode_tactile.py",
@@ -83,8 +98,8 @@
     },
     {
       "path": "scripts/test_episode.py",
-      "bytes": 24383,
-      "sha256": "59362986a84ae0e260cdced3831368de7a4ec5ef6bc0e7cb8e67ad819e66d930"
+      "bytes": 24794,
+      "sha256": "a86903a29651290f17025e3c38933662fab771be416a2e14e958edeb2bc17b9b"
     },
     {
       "path": "scripts/view.py",
@@ -102,9 +117,19 @@
       "sha256": "adb11962ac15df0ea9e00213785e491173269dbf64415d1d9f8dea88deeaeb24"
     },
     {
+      "path": "config/piper_physics.kit",
+      "bytes": 546,
+      "sha256": "a9277519b2a471ad3a9d8b3f067015297266de62d6d4a81f7e44f46502ef5e13"
+    },
+    {
+      "path": "config/robot_base.json",
+      "bytes": 299,
+      "sha256": "afd621f635b99877a00721408b7b7f17e753314d98f68f69224a684febe14793"
+    },
+    {
       "path": "config/scene_layout.json",
-      "bytes": 896,
-      "sha256": "268b55254892c16450c7b64f5b7b27a0acd1a6d32e8592d9350d30fc07358e57"
+      "bytes": 939,
+      "sha256": "6fd7d1ec3115c406b3447e86278f791a32369841ce6b63e8c70ab215b9d0c291"
     },
     {
       "path": "config/task_success_policy.json",
@@ -117,14 +142,19 @@
       "sha256": "bd24e790474c91ba3a50997c04bd6ea964ebe5bd9c2e7fce5e53204c90371be4"
     },
     {
+      "path": "generated/mount_from_dual.usda",
+      "bytes": 70754,
+      "sha256": "49b76254bc522ddef4610655028846e0914c585f3e8c4e88a83912e0d4e1e8a9"
+    },
+    {
       "path": "generated/piper_g1ws_scene.usda",
-      "bytes": 33825892,
-      "sha256": "df0d01ce71d5cffc57404b34fbbd54f85b527cd7301dd6f25336ba1889b0e452"
+      "bytes": 33898541,
+      "sha256": "66ad3719245800dae9d4fd52ba1ed28a6622fb8c05a84936a248fb2959a82fac"
     },
     {
       "path": "generated/presentation_pose.json",
-      "bytes": 809,
-      "sha256": "92af56087d41d760c0035a3f70a6c48cd57ff3e06e36f62f6b9532fa103ac974"
+      "bytes": 964,
+      "sha256": "7bf3b2a1eb11481479854ef46be176255d287aa5d4f61375ba679ba8a535e0fd"
     },
     {
       "path": "generated/rack_target_evidence.json",
@@ -490,6 +520,11 @@
       "path": "evidence/global_camera_alignment.json",
       "bytes": 227,
       "sha256": "bfeeb46fe2b5999394ba06a29223356b2cbcd21e732f3521a6a552ad9697724a"
+    },
+    {
+      "path": "evidence/single_arm_mount.json",
+      "bytes": 668,
+      "sha256": "ff656a97705f97f22fd43fa4b98659d0c89fcf58a62190752b596f2d260c492b"
     },
     {
       "path": "evidence/tactile_requirements.txt",

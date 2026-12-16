@@ -1,5 +1,6 @@
 """Kinematics of the pinned six-axis Piper URDF, in meters/radians."""
 from pathlib import Path
+import json
 import xml.etree.ElementTree as ET
 import numpy as np
 from scipy.spatial.transform import Rotation
@@ -11,6 +12,7 @@ TCP_OFFSET=np.array([0.,0.,.118576923297])
 class PiperKinematics:
     def __init__(self):
         tree=ET.parse(ROOT/'sources/piper_ros/src/piper_description/urdf/piper_description.urdf').getroot()
+        self.world_from_base=np.array(json.loads((ROOT/'config/robot_base.json').read_text())['world_from_base'],dtype=float)
         self.origins=[];self.limits=[];self.speed_limits=[]
         for i in range(1,7):
             j=tree.find(f"joint[@name='joint{i}']");o=j.find('origin');m=np.eye(4)
@@ -20,7 +22,7 @@ class PiperKinematics:
         self.limits=np.array(self.limits);self.speed_limits=np.array(self.speed_limits)
 
     def fk(self,q):
-        m=np.eye(4)
+        m=self.world_from_base.copy()
         for o,a in zip(self.origins,q):
             c,s=np.cos(a),np.sin(a);r=np.eye(4);r[:3,:3]=[[c,-s,0],[s,c,0],[0,0,1]];m=m@o@r
         m[:3,3]+=m[:3,:3]@TCP_OFFSET

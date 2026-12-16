@@ -1,0 +1,23 @@
+[package]
+title = "Piper CPU Physics Diagnostic"
+version = "0.1.0"
+[dependencies]
+"omni.usd" = {}
+"omni.physx" = {}
+"omni.physx.tensors" = {}
+"omni.physx.stageupdate" = {}
+"isaacsim.core.api" = {}
+"isaacsim.core.prims" = {}
+"isaacsim.core.utils" = {}
+"omni.kit.loop-isaac" = {}
+[settings]
+app.settings.persistent = false
+app.window.enabled = false
+app.renderer.enabled = false
+app.vulkan = false
+app.exts.folders.'++' = [
+    "@ISAAC_ROOT@/exts",
+    "@ISAAC_ROOT@/extscache",
+    "@ISAAC_ROOT@/extsPhysics",
+    "@ISAAC_ROOT@/extsDeprecated",
+]

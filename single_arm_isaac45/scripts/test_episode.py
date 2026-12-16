@@ -32,7 +32,16 @@ try:
             'extra_args':['--/app/hydraEngine/waitIdle=true','--/app/updateOrder/checkForHydraRenderComplete=1000']}
     # Use the verified official rendering experience when collecting cameras.
     # The experimental minimal experience can return empty render products.
-    app=SimulationApp(launch,experience='')
+    experience=''
+    if args.state_only:
+        import tempfile
+        with tempfile.NamedTemporaryFile(mode='w',suffix='.kit',delete=False) as kitfile:
+            kitfile.write((root/'config/piper_physics.kit').read_text().replace('@ISAAC_ROOT@',os.environ['ISAAC_PATH']))
+            experience=kitfile.name
+    try:
+        app=SimulationApp(launch,experience=experience)
+    finally:
+        if experience:Path(experience).unlink(missing_ok=True)
     import numpy as np
     from scipy.spatial.transform import Rotation,Slerp
     from pxr import Usd,UsdGeom,Gf,Sdf,UsdPhysics,PhysxSchema,PhysicsSchemaTools

@@ -1,0 +1,7 @@
+{
+  "callbacks_during_capture": 6360,
+  "dt_min_s": 0.004166666883975267,
+  "dt_max_s": 0.004166666883975267,
+  "actual_duration_s": 26.5000013820827,
+  "physics_scene": "/World/Physics"
+}

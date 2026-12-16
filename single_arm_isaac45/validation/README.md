@@ -7,3 +7,5 @@
 完整新场景触觉与第二采样点验证完成后另附对应 JSON。未测试 Windows，也未在另一台机器验证 GPU 驱动与系统库组合。
 
 完整 FEM 已通过，见 fem_result.json、four_stream_review.json。第二点见 cell00_runtime.json 和 cell00_capture_review.json。四卡调度未有四卡实测记录。
+
+当前带底板版本请看 [mount_v1](mount_v1/README.md)。本目录原四路结果对应此前无底板版本。

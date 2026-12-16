@@ -11,7 +11,7 @@
   "tcp_target_m": [
     0.242975780755,
     0.1,
-    0.0395
+    0.0485
   ],
   "tcp_actual_fk": [
     [
@@ -30,7 +30,7 @@
       1.952745332647834e-08,
       -8.221360068638332e-08,
       -0.999999999999996,
-      0.03950000478388961
+      0.04850000478388961
     ],
     [
       0.0,
@@ -40,5 +40,11 @@
     ]
   ],
   "residual_norm": 1.155049096413058e-08,
-  "jaw_gap_m": 0.028
+  "jaw_gap_m": 0.028,
+  "base_world_m": [
+    0,
+    0,
+    0.009
+  ],
+  "note": "Illustrative authored pose shifted with mount; build_test_plan re-solves world task targets."
 }
