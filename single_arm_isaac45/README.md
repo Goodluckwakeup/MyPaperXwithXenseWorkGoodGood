@@ -1,5 +1,7 @@
 # 单臂 Piper + G1-WS 绿幕采集工程
 
+首次使用请阅读 [完整中文使用指南](使用指南.md)，包含 Slurm 四卡采集、独立 CPU 触觉、进度查看与恢复流程。
+
 本目录合并了单臂最终外观和已跑过历史 50 点的采集修复。使用标准 Piper 六轴、双指 G1-WS、银灰/黑色 L515、修正后的相机孔位和避让支架、白桌、绿色背景。这里没有双臂实验台。
 
 支持 Linux x86_64、Isaac Sim 4.5.0 独立安装版及其 Python 3.10。场景打开与 RGB/光学深度采集使用 Isaac 自带依赖。FEM 另使用已有的 Xense Sim 4.5 SDK、G1-WS 资源和兼容 Python 环境。硬件 xensesdk 不提供 FemSensor。本机已用版本为 isaac_xensesim_dist_v1.1.0。
