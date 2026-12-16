@@ -83,3 +83,7 @@ nohup python3 -u scripts/batch.py fem --workers 4 --output /你的数据盘/gree
 第一阶段绝不自动调用 FEM。每卡日志为 gpu0.log 至 gpu3.log。第二阶段日志在各 cell/fem.log。每条仍为左右两个持久传感器，保持完整 796 帧和计算参数。四路归档回执写 fem_receipt.json。断点恢复仅跳过哈希核对通过的完整结果，部分失败结果保留供排查。四卡编号不会改变固定采样清单。
 
 本次实测 cell27 和 cell00 完整采集成功。cell27 左右 FEM 全 796 帧、接触、释放、四路检查及 6415 文件归档回读通过，见 validation/four_stream_review.json。归档验证不代表物理触觉已标定。四卡调度已检查 50 个 cell 无重复遗漏，尚未四卡硬件实测。
+
+## Slurm 集群
+
+使用 [Slurm 提交说明](slurm/README.md)，包含四个单卡数组采集任务和独立 CPU FEM 作业。集群 partition/account 与路径由目标环境指定。

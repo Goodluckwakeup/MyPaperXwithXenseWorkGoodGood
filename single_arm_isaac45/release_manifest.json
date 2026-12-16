@@ -38,8 +38,8 @@
     },
     {
       "path": "scripts/freeze.py",
-      "bytes": 481,
-      "sha256": "ed6da6a46536ea80337bd15172a52ab8f7ec14977e665a1938b53abc9a1f3c48"
+      "bytes": 489,
+      "sha256": "ded87e76ca0074b14d5b7e64d12ae0f7fd5becb74b4f6159d3a30e88da6ffbe7"
     },
     {
       "path": "scripts/piper.py",
@@ -75,6 +75,11 @@
       "path": "scripts/review_episode.py",
       "bytes": 10048,
       "sha256": "477cb42b2f37f892e22dd2179de58adb305b04355a5be955d448f2295a85afb0"
+    },
+    {
+      "path": "scripts/slurm_capture.py",
+      "bytes": 2590,
+      "sha256": "4e1f5dcdb5227804af5d9495a0c179c8358c7f7b23275887aed4dfcf9dfee897"
     },
     {
       "path": "scripts/test_episode.py",
@@ -495,6 +500,21 @@
       "path": "evidence/xensesim_archive.json",
       "bytes": 347,
       "sha256": "58b3473c6c40a5212f54566d65a85ff3c80492aa3a73df2bdee8bdc10a00b9bd"
+    },
+    {
+      "path": "slurm/README.md",
+      "bytes": 2271,
+      "sha256": "51632274aea3ac117cf8ef04a0a4107df178d1caa6284f3199ab8e3ba86020ac"
+    },
+    {
+      "path": "slurm/capture.sbatch",
+      "bytes": 578,
+      "sha256": "9af70c98ec0f3265577effabcc550dcdabb35427b7b7eda6254f224b12c68070"
+    },
+    {
+      "path": "slurm/fem.sbatch",
+      "bytes": 493,
+      "sha256": "1c7763c7b0d2d86d0912a4ddfebb6b6cdc6b134182934500014d79e5115be8fc"
     }
   ]
 }
